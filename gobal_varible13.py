@@ -1,0 +1,8 @@
+gobal_varible = "I'm outside the function"
+
+def my_function():
+    print(gobal_varible)
+
+my_function()
+
+print(gobal_varible)
